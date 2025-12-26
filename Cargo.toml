@@ -1,0 +1,16 @@
+[package]
+name = "sjh-rs"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "sjh"
+path = "src/bin/main.rs"
+
+[dependencies]
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[build-dependencies]
+cc = "1"
